@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Store</title>
+
+    <style>
+
+        body{
+            background: linear-gradient(to right, #dbeafe, #fef3c7);
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 30px;
+        }
+
+        h1{
+            color: #1e3a8a;
+        }
+
+        .container{
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .card{
+            background: white;
+            width: 250px;
+            padding: 20px;
+            border-radius: 20px;
+            box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+        }
+
+        img{
+            width: 150px;
+            height: 220px;
+            border-radius: 10px;
+        }
+
+        button{
+            background: #2563eb;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 10px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        button:hover{
+            background: #1d4ed8;
+        }
+
+        .output{
+            margin-top: 10px;
+            line-height: 1.6;
+        }
+
+        .buy{
+            display: inline-block;
+            margin-top: 8px;
+            background: green;
+            color: white;
+            padding: 8px 12px;
+            border-radius: 8px;
+            text-decoration: none;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>📚 Book Collection Store</h1>
+
+    <div class="container">
+
+        <!-- Book 1 -->
+        <div class="card">
+
+            <img src="book.jpg">
+
+            <h3>Ponniyin Selvan</h3>
+
+            <button onclick="show1()">Show Details</button>
+
+            <div class="output" id="out1"></div>
+
+        </div>
+
+        <!-- Book 2 -->
+        <div class="card">
+
+            <img src="harry.jpg">
+
+            <h3>Harry Potter</h3>
+
+            <button onclick="show2()">Show Details</button>
+
+            <div class="output" id="out2"></div>
+
+        </div>
+
+        <!-- Book 3 -->
+        <div class="card">
+
+            <img src="apj.jpg">
+
+            <h3>Wings of Fire</h3>
+
+            <button onclick="show3()">Show Details</button>
+
+            <div class="output" id="out3"></div>
+
+        </div>
+
+    </div>
+
+    <script>
+
+        function show1(){
+
+            let book = {
+                title: "Ponniyin Selvan",
+                author: "Kalki Krishnamurthy",
+                price: "₹899",
+                link: "https://www.amazon.in/s?k=ponniyin+selvan"
+            };
+
+            document.getElementById("out1").innerHTML =
+                "📖 " + book.title + "<br>" +
+                "✍️ " + book.author + "<br>" +
+                "💰 " + book.price + "<br>" +
+                "<a class='buy' href='" + book.link + "' target='_blank'>Buy Now</a>";
+        }
+
+        function show2(){
+
+            let book = {
+                title: "Harry Potter",
+                author: "J.K. Rowling",
+                price: "₹699",
+                link: "https://www.amazon.in/s?k=harry+potter"
+            };
+
+            document.getElementById("out2").innerHTML =
+                "📖 " + book.title + "<br>" +
+                "✍️ " + book.author + "<br>" +
+                "💰 " + book.price + "<br>" +
+                "<a class='buy' href='" + book.link + "' target='_blank'>Buy Now</a>";
+        }
+
+        function show3(){
+
+            let book = {
+                title: "Wings of Fire",
+                author: "A.P.J Abdul Kalam",
+                price: "₹499",
+                link: "https://www.amazon.in/s?k=wings+of+fire+book"
+            };
+
+            document.getElementById("out3").innerHTML =
+                "📖 " + book.title + "<br>" +
+                "✍️ " + book.author + "<br>" +
+                "💰 " + book.price + "<br>" +
+                "<a class='buy' href='" + book.link + "' target='_blank'>Buy Now</a>";
+        }
+
+    </script>
+
+</body>
+</html>
